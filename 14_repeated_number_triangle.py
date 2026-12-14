@@ -1,6 +1,5 @@
 """
 Pattern 14: Repeated Number Triangle
-
 Idea: Row i prints the number i, i times.
 
 Sample output (n = 5):
