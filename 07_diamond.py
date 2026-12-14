@@ -1,6 +1,5 @@
 """
 Pattern 7: Diamond
-
 Idea: Pyramid on top, inverted pyramid at the bottom (skip the middle row twice).
 
 Sample output (n = 5):
