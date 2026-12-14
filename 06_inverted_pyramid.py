@@ -1,6 +1,5 @@
 """
 Pattern 6: Inverted Pyramid
-
 Idea: Reverse the row order of the pyramid.
 
 Sample output (n = 5):
