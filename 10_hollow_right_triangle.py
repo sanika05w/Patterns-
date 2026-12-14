@@ -1,6 +1,5 @@
 """
 Pattern 10: Hollow Right Triangle
-
 Idea: First and last row are full. Middle rows have only 2 stars (start and end).
 
 Sample output (n = 5):
