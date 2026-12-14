@@ -1,6 +1,5 @@
 """
 Pattern 12: Hollow Diamond
-
 Idea: Hollow pyramid on top and hollow inverted pyramid at bottom.
 
 Sample output (n = 5):
