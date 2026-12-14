@@ -1,6 +1,5 @@
 """
 Pattern 8: Hollow Square
-
 Idea: Print a star only on the border: first/last row or first/last column.
 
 Sample output (n = 5):
