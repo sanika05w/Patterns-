@@ -1,6 +1,5 @@
 """
 Pattern 5: Pyramid
-
 Idea: Row i has (n - i) spaces and then i stars with a space after each.
 
 Sample output (n = 5):
