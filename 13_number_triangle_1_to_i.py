@@ -1,6 +1,5 @@
 """
 Pattern 13: Number Triangle (1 to i)
-
 Idea: Row i prints numbers from 1 to i.
 
 Sample output (n = 5):
