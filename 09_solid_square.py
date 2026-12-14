@@ -2,7 +2,6 @@
 Pattern 9: Solid Square
 
 Idea: n rows, each with n stars.
-
 Sample output (n = 5):
 * * * * *
 * * * * *
