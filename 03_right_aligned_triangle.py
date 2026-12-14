@@ -1,6 +1,5 @@
 """
 Pattern 3: Right-Aligned Triangle
-
 Idea: Print spaces first (2 per missing star), then the stars.
 
 Sample output (n = 5):
