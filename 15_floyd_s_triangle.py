@@ -1,6 +1,5 @@
 """
 Pattern 15: Floyd's Triangle
-
 Idea: Keep one counter that never resets. Print and increase it.
 
 Sample output (n = 5):
