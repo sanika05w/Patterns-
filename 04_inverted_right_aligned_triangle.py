@@ -1,6 +1,5 @@
 """
 Pattern 4: Inverted Right-Aligned Triangle
-
 Idea: Rows go down from n to 1; spaces grow as stars shrink.
 
 Sample output (n = 5):
