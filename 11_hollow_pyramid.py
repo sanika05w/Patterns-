@@ -1,6 +1,5 @@
 """
 Pattern 11: Hollow Pyramid
-
 Idea: Top is one star, bottom row is full, middle rows have 2 stars with gap.
 
 Sample output (n = 5):
