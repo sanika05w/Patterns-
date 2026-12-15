@@ -1,6 +1,5 @@
 """
 Pattern 26: Left Half Diamond
-
 Idea: Same as the half diamond, but each row is right-aligned.
 
 Sample output (n = 5):
