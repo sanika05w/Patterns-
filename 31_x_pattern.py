@@ -1,8 +1,6 @@
 """
 Pattern 31: X Pattern
-
 Idea: Star when row == column (main diagonal) or row + column == n - 1 (other diagonal).
-
 Sample output (n = 5):
 *   *
  * *
