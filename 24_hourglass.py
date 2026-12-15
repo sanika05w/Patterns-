@@ -1,6 +1,5 @@
 """
 Pattern 24: Hourglass
-
 Idea: Inverted pyramid on top, normal pyramid at bottom.
 
 Sample output (n = 5):
