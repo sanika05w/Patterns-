@@ -1,6 +1,5 @@
 """
 Pattern 16: Inverted Number Triangle
-
 Idea: Row i (going down from n) prints 1 to i.
 
 Sample output (n = 5):
