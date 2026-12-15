@@ -1,6 +1,5 @@
 """
 Pattern 22: Inverted Alphabet Triangle
-
 Idea: Row i (going down from n) prints the first i letters.
 
 Sample output (n = 5):
