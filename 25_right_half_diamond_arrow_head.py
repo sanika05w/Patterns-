@@ -1,6 +1,5 @@
 """
 Pattern 25: Right Half Diamond (Arrow Head)
-
 Idea: Stars grow up to n, then shrink back.
 
 Sample output (n = 5):
