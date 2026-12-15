@@ -1,6 +1,5 @@
 """
 Pattern 17: Number Pyramid (1 12 121 style)
-
 Idea: Go up from 1 to i, then come back down to 1. Use n up to 9.
 
 Sample output (n = 5):
