@@ -1,6 +1,5 @@
 """
 Pattern 33: Hollow Inverted Triangle
-
 Idea: Top row full, bottom is one star, middle rows only have the two ends.
 
 Sample output (n = 5):
