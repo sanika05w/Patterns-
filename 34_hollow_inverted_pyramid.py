@@ -1,6 +1,5 @@
 """
 Pattern 34: Hollow Inverted Pyramid
-
 Idea: Top row full, then rows with 2 stars getting closer, ends with one star.
 
 Sample output (n = 5):
