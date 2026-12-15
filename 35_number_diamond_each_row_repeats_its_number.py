@@ -1,6 +1,5 @@
 """
 Pattern 35: Number Diamond (each row repeats its number)
-
 Idea: Pyramid of the row number, then the mirrored lower half.
 
 Sample output (n = 5):
