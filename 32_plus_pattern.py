@@ -1,6 +1,5 @@
 """
 Pattern 32: Plus Pattern
-
 Idea: Star on the middle row or the middle column.
 
 Sample output (n = 5):
