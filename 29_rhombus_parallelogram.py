@@ -1,6 +1,5 @@
 """
 Pattern 29: Rhombus (Parallelogram)
-
 Idea: Each row has n stars, shifted right by one space less each time.
 
 Sample output (n = 5):
