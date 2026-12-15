@@ -1,6 +1,5 @@
 """
 Pattern 28: Descending Number Triangle (5 / 5 4 / 5 4 3)
-
 Idea: Row i starts from n and goes down i numbers.
 
 Sample output (n = 5):
