@@ -1,6 +1,5 @@
 """
 Pattern 20: Repeated Letter Triangle (A BB CCC)
-
 Idea: Row i prints the i-th letter, i times.
 
 Sample output (n = 5):
