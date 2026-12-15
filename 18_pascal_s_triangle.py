@@ -1,6 +1,5 @@
 """
 Pattern 18: Pascal's Triangle
-
 Idea: Each number is a combination C(row, k). Center each row.
 
 Sample output (n = 5):
