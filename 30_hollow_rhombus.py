@@ -1,6 +1,5 @@
 """
 Pattern 30: Hollow Rhombus
-
 Idea: Top and bottom rows are full. Middle rows have stars only at the ends.
 
 Sample output (n = 5):
