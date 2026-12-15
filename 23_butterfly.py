@@ -1,6 +1,5 @@
 """
 Pattern 23: Butterfly
-
 Idea: Stars on the left and right, with gap in the middle. Top half grows, bottom half shrinks.
 
 Sample output (n = 5):
