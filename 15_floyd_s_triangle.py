@@ -10,6 +10,7 @@ Sample output (n = 5):
 11 12 13 14 15
 """
 
+
 n = int(input("Enter n (size of pattern): "))
 
 num = 1
