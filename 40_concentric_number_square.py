@@ -1,6 +1,5 @@
 """
 Pattern 40: Concentric Number Square
-
 Idea: Value = distance from the centre (largest of row/col distance) + 1.
 
 Sample output (n = 5):
