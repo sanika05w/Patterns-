@@ -1,6 +1,5 @@
 """
 Pattern 42: Palindrome Number Pyramid (1 / 2 1 2 / 3 2 1 2 3)
-
 Idea: Count down from i to 1, then count up from 2 to i.
 
 Sample output (n = 5):
