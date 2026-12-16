@@ -1,6 +1,5 @@
 """
 Pattern 41: Centered Number Pyramid (1 / 2 3 2 / 3 4 5 4 3)
-
 Idea: Row i goes up from i to 2i-1 and comes back down to i.
 
 Sample output (n = 5):
