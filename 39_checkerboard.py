@@ -1,6 +1,5 @@
 """
 Pattern 39: Checkerboard
-
 Idea: If (row + column) is even print '#', otherwise print '.'.
 
 Sample output (n = 5):
