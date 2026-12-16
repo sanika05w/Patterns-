@@ -1,6 +1,5 @@
 """
 Pattern 37: Spiral Number Matrix
-
 Idea: Fill the border, then shrink the boundaries (top, bottom, left, right) and repeat.
 
 Sample output (n = 5):
