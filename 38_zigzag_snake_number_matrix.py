@@ -1,6 +1,5 @@
 """
 Pattern 38: Zigzag (Snake) Number Matrix
-
 Idea: Fill each row with numbers. Reverse every odd row.
 
 Sample output (n = 5):
