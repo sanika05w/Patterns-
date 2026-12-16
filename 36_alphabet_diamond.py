@@ -1,6 +1,5 @@
 """
 Pattern 36: Alphabet Diamond
-
 Idea: Alphabet pyramid on top and its mirror at the bottom.
 
 Sample output (n = 5):
