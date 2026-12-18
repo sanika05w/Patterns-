@@ -1,6 +1,5 @@
 """
 Pattern 43: K Pattern
-
 Idea: Left column is always a star. The second star moves towards the middle then away.
 
 Sample output (n = 5):
